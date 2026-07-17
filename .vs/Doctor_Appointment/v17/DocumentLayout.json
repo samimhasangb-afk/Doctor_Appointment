@@ -1,12 +1,122 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|c:\\users\\shamim hasan\\source\\repos\\doctor_appointment\\repositories\\implementations\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|solutionrelative:repositories\\implementations\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|c:\\users\\shamim hasan\\source\\repos\\doctor_appointment\\repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|solutionrelative:repositories\\implementations\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|c:\\users\\shamim hasan\\source\\repos\\doctor_appointment\\services\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|solutionrelative:services\\interfaces\\ipatientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|c:\\users\\shamim hasan\\source\\repos\\doctor_appointment\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|c:\\users\\shamim hasan\\source\\repos\\doctor_appointment\\model\\appointment\\appointmentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|solutionrelative:model\\appointment\\appointmentresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|c:\\users\\shamim hasan\\source\\repos\\doctor_appointment\\model\\appointment\\appointmentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776C6D3-62E5-43E9-8A75-824A485959FA}|Doctor_Appointment.csproj|solutionrelative:model\\appointment\\appointmentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Repositories\\Implementations\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Repositories\\Implementations\\PatientRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\PatientRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T17:13:54.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Repositories\\Implementations\\UserRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\UserRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T17:13:49.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPatientService.cs",
+              "DocumentMoniker": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Services\\Interfaces\\IPatientService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IPatientService.cs",
+              "ToolTip": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Services\\Interfaces\\IPatientService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IPatientService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T17:11:56.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T17:11:35.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppointmentResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Model\\Appointment\\AppointmentResponseDto.cs",
+              "RelativeDocumentMoniker": "Model\\Appointment\\AppointmentResponseDto.cs",
+              "ToolTip": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Model\\Appointment\\AppointmentResponseDto.cs",
+              "RelativeToolTip": "Model\\Appointment\\AppointmentResponseDto.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAywBAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T17:10:44.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppointmentUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Model\\Appointment\\AppointmentUpdateDto.cs",
+              "RelativeDocumentMoniker": "Model\\Appointment\\AppointmentUpdateDto.cs",
+              "ToolTip": "C:\\Users\\Shamim Hasan\\source\\repos\\Doctor_Appointment\\Model\\Appointment\\AppointmentUpdateDto.cs",
+              "RelativeToolTip": "Model\\Appointment\\AppointmentUpdateDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-17T17:10:34.495Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

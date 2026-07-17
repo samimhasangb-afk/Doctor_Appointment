@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Doctor_Appointment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d8c22429bbc41efa4c06e3080a87161c9bdbb1ec")]
 [assembly: System.Reflection.AssemblyProductAttribute("Doctor_Appointment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Doctor_Appointment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

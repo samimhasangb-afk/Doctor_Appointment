@@ -1,0 +1,8 @@
+C:\Users\Shamim Hasan\source\repos\Doctor_Appointment\obj\Debug\net8.0\Doctor_Appointment.csproj.AssemblyReference.cache
+C:\Users\Shamim Hasan\source\repos\Doctor_Appointment\obj\Debug\net8.0\Doctor_Appointment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shamim Hasan\source\repos\Doctor_Appointment\obj\Debug\net8.0\Doctor_Appointment.AssemblyInfoInputs.cache
+C:\Users\Shamim Hasan\source\repos\Doctor_Appointment\obj\Debug\net8.0\Doctor_Appointment.AssemblyInfo.cs
+C:\Users\Shamim Hasan\source\repos\Doctor_Appointment\obj\Debug\net8.0\Doctor_Appointment.csproj.CoreCompileInputs.cache
+C:\Users\Shamim Hasan\source\repos\Doctor_Appointment\obj\Debug\net8.0\Doctor_Appointment.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Shamim Hasan\source\repos\Doctor_Appointment\obj\Debug\net8.0\Doctor_Appointment.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Shamim Hasan\source\repos\Doctor_Appointment\obj\Debug\net8.0\Doctor_Appointment.sourcelink.json
